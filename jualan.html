@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jualan &amp; Rekomendasi — Bayu</title>
+<meta name="description" content="Paket jasa pembuatan website dan aplikasi Web3, plus rekomendasi tools gratis yang saya pakai sendiri. Konsultasi gratis, penawaran sesuai kebutuhan.">
+<link rel="canonical" href="https://bayusd.github.io/jualan.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jualan &amp; Rekomendasi — Bayu">
+<meta property="og:description" content="Paket jasa website &amp; Web3, plus rekomendasi tools gratis yang saya pakai sendiri.">
+<meta property="og:url" content="https://bayusd.github.io/jualan.html">
+<meta property="og:image" content="https://bayusd.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#0f1a2e; --card:#121f38; --line:#1e2c4a;
+    --text:#e8eefc; --muted:#9db0d4; --accent:#0ea5e9; --accent2:#22d3ee;
+    --ok:#34d399; --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:20px;letter-spacing:.3px;color:var(--text)}
+  .brand span{color:var(--accent2)}
+  nav{display:flex;gap:20px;flex-wrap:wrap}
+  nav a{color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--text);text-decoration:none}
+  nav a.active{color:var(--accent2);font-weight:700}
+  .hero{padding:60px 0 44px;background:radial-gradient(900px 420px at 15% -10%,rgba(14,165,233,.25),transparent 60%),radial-gradient(700px 380px at 90% 0%,rgba(34,211,238,.14),transparent 60%)}
+  .badge{display:inline-block;background:rgba(52,211,153,.12);color:var(--ok);border:1px solid rgba(52,211,153,.4);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:18px}
+  h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;margin-bottom:14px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:17px;max-width:640px}
+  section{padding:52px 0}
+  h2{font-size:27px;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px;max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px;margin-bottom:12px}
+  .card ul{color:var(--muted);font-size:14.5px;margin:0 0 16px 18px}
+  .card ul li{margin-bottom:5px}
+  .card .spacer{flex:1}
+  .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent2);background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.3);padding:3px 9px;border-radius:999px;margin-bottom:12px;align-self:flex-start}
+  .tag.free{color:var(--ok);background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.35)}
+  .price{font-size:15px;color:var(--text);margin-bottom:14px}
+  .price b{color:var(--accent2)}
+  .btn{display:inline-block;padding:11px 20px;border-radius:12px;font-weight:700;font-size:15px;text-align:center}
+  .btn-main{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f}
+  .btn-main:hover{text-decoration:none;opacity:.92}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:var(--bg2)}
+  .btn-ghost:hover{text-decoration:none;border-color:var(--accent)}
+  .faq{display:grid;gap:14px;max-width:760px}
+  .faq .item{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+  .faq b{display:block;margin-bottom:5px;font-size:16px}
+  .faq p{color:var(--muted);font-size:15px}
+  .disclosure{background:rgba(14,165,233,.08);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;color:var(--muted);font-size:14.5px;max-width:760px}
+  .contact{background:linear-gradient(135deg,rgba(14,165,233,.16),rgba(34,211,238,.08));border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
+  .contact h2{margin-bottom:10px}
+  .contact p{color:var(--muted);max-width:520px;margin:0 auto 22px}
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
+  @media (max-width:560px){.hero{padding:44px 0 36px}section{padding:40px 0}.nav{gap:6px 14px}.brand{font-size:18px}nav{gap:14px}nav a{font-size:14px}.btn{padding:11px 18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Bayu<span>.</span>dev</a>
+    <nav>
+      <a href="index.html#layanan">Layanan</a>
+      <a href="index.html#karya">Karya</a>
+      <a href="jualan.html" class="active">Jualan</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">● Konsultasi gratis</span>
+    <h1>Jualan jasa &amp; <span class="grad">rekomendasi pilihan.</span></h1>
+    <p class="lead">Di halaman ini ada paket jasa yang bisa kamu pesan langsung, plus tools gratis yang saya pakai sendiri untuk membangun website ini. Semua transparan — tidak ada biaya tersembunyi.</p>
+  </div>
+</div>
+
+<section id="paket">
+  <div class="wrap">
+    <h2>Paket jasa</h2>
+    <p class="sub">Harga akhir menyesuaikan kebutuhan — konsultasi dan penawaran gratis, tanpa kewajiban lanjut.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">LANDING PAGE</span>
+        <h3>Landing Page Promosi</h3>
+        <p>Satu halaman fokus untuk promosi produk, jasa, atau acara — siap dibagikan ke WhatsApp dan media sosial.</p>
+        <ul>
+          <li>Desain responsif, enak di HP</li>
+          <li>Tombol WhatsApp / kontak langsung</li>
+          <li>Preview share rapi (gambar + judul)</li>
+          <li>Online dengan HTTPS</li>
+        </ul>
+        <div class="spacer"></div>
+        <p class="price"><b>Konsultasi gratis</b> — penawaran sesuai kebutuhan</p>
+        <a class="btn btn-main" href="https://github.com/bayusd">Minta penawaran</a>
+      </div>
+      <div class="card">
+        <span class="tag">WEBSITE</span>
+        <h3>Website Portofolio / Usaha</h3>
+        <p>Website multi-halaman untuk profil usaha, portofolio, atau katalog sederhana — seperti website ini.</p>
+        <ul>
+          <li>Beberapa halaman (beranda, layanan, karya, kontak)</li>
+          <li>SEO dasar + sitemap</li>
+          <li>Cepat dimuat, tanpa biaya hosting bulanan</li>
+          <li>Bisa pakai domain sendiri nanti</li>
+        </ul>
+        <div class="spacer"></div>
+        <p class="price"><b>Konsultasi gratis</b> — penawaran sesuai kebutuhan</p>
+        <a class="btn btn-main" href="https://github.com/bayusd">Minta penawaran</a>
+      </div>
+      <div class="card">
+        <span class="tag">WEB3</span>
+        <h3>Aplikasi Web3 / DApp</h3>
+        <p>Dashboard on-chain, integrasi wallet, dan smart contract di jaringan EVM (Base, BNB Chain, Celo, Arbitrum).</p>
+        <ul>
+          <li>Koneksi wallet &amp; baca data on-chain</li>
+          <li>Smart contract teruji</li>
+          <li>Demo publik yang bisa dicoba juri/pengguna</li>
+          <li>Dokumentasi pemakaian</li>
+        </ul>
+        <div class="spacer"></div>
+        <p class="price"><b>Konsultasi gratis</b> — penawaran sesuai kebutuhan</p>
+        <a class="btn btn-main" href="https://github.com/bayusd">Minta penawaran</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rekomendasi">
+  <div class="wrap">
+    <h2>Rekomendasi tools gratis</h2>
+    <p class="sub">Tools yang saya pakai sendiri dan berani saya rekomendasikan. Semuanya punya paket gratis yang benar-benar bisa dipakai, bukan sekadar uji coba.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag free">GRATIS</span>
+        <h3>Cloudflare Pages</h3>
+        <p>Hosting website statis gratis dengan bandwidth tanpa batas dan HTTPS otomatis. Cocok untuk landing page dan website portofolio.</p>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="https://developers.cloudflare.com/pages/">Lihat Cloudflare Pages</a>
+      </div>
+      <div class="card">
+        <span class="tag free">GRATIS</span>
+        <h3>GitHub Pages</h3>
+        <p>Hosting gratis langsung dari repositori GitHub — website ini sendiri berjalan di sini, dengan alamat bayusd.github.io.</p>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="https://pages.github.com/">Lihat GitHub Pages</a>
+      </div>
+      <div class="card">
+        <span class="tag">DOMAIN</span>
+        <h3>Cloudflare Registrar</h3>
+        <p>Beli domain sendiri dengan harga pokok tanpa markup, plus DNS dan perlindungan privasi gratis. Langkah lanjutan setelah website gratisan jalan.</p>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="https://www.cloudflare.com/products/registrar/">Lihat Cloudflare Registrar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <h2>Coba demo garapan saya</h2>
+    <p class="sub">Bukti nyata, bukan janji — dua demo publik ini bisa kamu buka dan coba sendiri sekarang.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">DEMO LIVE</span>
+        <h3>Nyebrang</h3>
+        <p>Demo pembayaran lintas negara di Fiber Network: uang sampai dalam hitungan detik, lengkap dengan toko contoh yang bisa dicoba.</p>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="https://bayusd.github.io/nyebrang/">Buka demo Nyebrang</a>
+      </div>
+      <div class="card">
+        <span class="tag">DEMO LIVE</span>
+        <h3>MilestoneVault</h3>
+        <p>Demo escrow berbasis milestone di Arbitrum dengan angka yang dibaca langsung dari blockchain.</p>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="https://bayusd.github.io/milestonevault-arbitrum/">Buka demo MilestoneVault</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Tanya jawab</h2>
+    <p class="sub">Hal yang paling sering ditanyakan sebelum pesan.</p>
+    <div class="faq">
+      <div class="item">
+        <b>Bagaimana cara pesan?</b>
+        <p>Ceritakan kebutuhanmu lewat tombol kontak — cukup garis besarnya saja. Saya balas dengan penawaran dan perkiraan waktu pengerjaan, gratis dan tanpa kewajiban.</p>
+      </div>
+      <div class="item">
+        <b>Apakah websitenya benar-benar gratis hosting?</b>
+        <p>Ya. Website statis bisa berjalan gratis selamanya di GitHub Pages atau Cloudflare Pages, sudah termasuk HTTPS. Biaya hanya muncul bila kamu ingin domain sendiri (mis. namamu.com) atau fitur server khusus.</p>
+      </div>
+      <div class="item">
+        <b>Bisa revisi?</b>
+        <p>Bisa. Setiap paket termasuk revisi wajar sampai tampilannya sesuai kebutuhanmu — detailnya kita sepakati di awal sebelum pengerjaan.</p>
+      </div>
+      <div class="item">
+        <b>Bagaimana pembayarannya?</b>
+        <p>Cara dan tahap pembayaran dibicarakan di awal dan disepakati bersama sebelum pengerjaan dimulai — tidak ada biaya yang muncul tiba-tiba di tengah jalan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="disclosure">
+  <div class="wrap">
+    <div class="disclosure">
+      <b style="color:var(--text)">Transparansi tautan:</b> sebagian tautan rekomendasi di halaman ini disiapkan sebagai tautan afiliasi. Saat ini tautan tersebut mengarah ke situs resmi masing-masing layanan tanpa kode afiliasi, jadi harga yang kamu bayar sama persis dan tidak ada biaya tambahan apa pun. Bila program afiliasinya aktif nanti, keterangan ini akan diperbarui.
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Siap mulai?</h2>
+      <p>Ceritakan kebutuhanmu — konsultasi gratis, penawaran menyusul tanpa kewajiban.</p>
+      <a class="btn btn-main" href="https://github.com/bayusd">Hubungi saya</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Bayu · <a href="index.html">Beranda</a> · <a href="jualan.html">Jualan &amp; Rekomendasi</a></div>
+</footer>
+</body>
+</html>

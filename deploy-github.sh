@@ -14,7 +14,7 @@ LOGIN="$(gh api user --jq .login)"
 
 echo "== Siapkan repo lokal =="
 if [ ! -d .git ]; then git init -b main >/dev/null; fi
-git add index.html 404.html favicon.svg robots.txt sitemap.xml README.md
+git add index.html 404.html favicon.svg robots.txt sitemap.xml README.md og.png
 if ! git diff --cached --quiet; then
   git -c user.name="bayusd" -c user.email="353935841+bayusd@users.noreply.github.com" \
     commit -m "Website portofolio Bayu (GitHub Pages)" >/dev/null

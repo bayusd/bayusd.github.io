@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bayu — Website, Aplikasi Web3 &amp; Garapan Digital</title>
+<meta name="description" content="Website portofolio Bayu: pembuatan website, aplikasi Web3, dan proyek hackathon. Dibangun cepat, rapi, dan siap online.">
+<meta name="theme-color" content="#0b1220">
+<link rel="canonical" href="https://bayusd.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bayu — Website, Aplikasi Web3 &amp; Garapan Digital">
+<meta property="og:description" content="Pembuatan website, landing page, dan aplikasi Web3 yang ringan dibuka dan siap menghasilkan.">
+<meta property="og:url" content="https://bayusd.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#0f1a2e; --card:#121f38; --line:#1e2c4a;
+    --text:#e8eefc; --muted:#9db0d4; --accent:#0ea5e9; --accent2:#22d3ee;
+    --ok:#34d399; --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:20px;letter-spacing:.3px}
+  .brand span{color:var(--accent2)}
+  nav{display:flex;gap:20px;flex-wrap:wrap}
+  nav a{color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--text);text-decoration:none}
+  .hero{padding:72px 0 56px;background:radial-gradient(900px 420px at 15% -10%,rgba(14,165,233,.25),transparent 60%),radial-gradient(700px 380px at 90% 0%,rgba(34,211,238,.14),transparent 60%)}
+  .badge{display:inline-block;background:rgba(52,211,153,.12);color:var(--ok);border:1px solid rgba(52,211,153,.4);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:18px}
+  h1{font-size:clamp(30px,5.2vw,50px);line-height:1.15;margin-bottom:16px}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:18px;max-width:640px;margin-bottom:28px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:700;font-size:15px}
+  .btn-main{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f}
+  .btn-main:hover{text-decoration:none;opacity:.92}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:var(--card)}
+  .btn-ghost:hover{text-decoration:none;border-color:var(--accent)}
+  section{padding:56px 0}
+  h2{font-size:28px;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px;max-width:620px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent2);background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.3);padding:3px 9px;border-radius:999px;margin-bottom:12px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+  .step{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .step b{display:block;font-size:16px;margin-bottom:6px}
+  .step b::before{counter-increment:step;content:counter(step) ". ";color:var(--accent2)}
+  .step p{color:var(--muted);font-size:15px}
+  .contact{background:linear-gradient(135deg,rgba(14,165,233,.16),rgba(34,211,238,.08));border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
+  .contact h2{margin-bottom:10px}
+  .contact p{color:var(--muted);max-width:520px;margin:0 auto 22px}
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
+  @media (max-width:560px){.hero{padding:48px 0 40px}section{padding:42px 0}.nav{gap:6px 14px}.brand{font-size:18px}nav{gap:14px}nav a{font-size:14px}.btn{padding:11px 18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Bayu<span>.</span>dev</div>
+    <nav>
+      <a href="#layanan">Layanan</a>
+      <a href="#karya">Karya</a>
+      <a href="#proses">Proses</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">● Siap menerima proyek</span>
+    <h1>Website cepat, rapi,<br>dan <span class="grad">siap menghasilkan.</span></h1>
+    <p class="lead">Saya membangun website, landing page, dan aplikasi Web3 yang ringan dibuka, enak dilihat di HP, dan gampang dikelola. Dari ide sampai online — beres.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="#kontak">Mulai proyek</a>
+      <a class="btn btn-ghost" href="#karya">Lihat karya</a>
+    </div>
+  </div>
+</div>
+
+<section id="layanan">
+  <div class="wrap">
+    <h2>Layanan</h2>
+    <p class="sub">Pilih yang paling cocok dengan kebutuhanmu. Semua dikerjakan sampai online dan teruji.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">WEBSITE</span>
+        <h3>Website &amp; Landing Page</h3>
+        <p>Halaman promosi, profil usaha, atau portofolio yang cepat dimuat dan tampil profesional di semua perangkat.</p>
+      </div>
+      <div class="card">
+        <span class="tag">WEB3</span>
+        <h3>Aplikasi Web3 &amp; Smart Contract</h3>
+        <p>DApp, dashboard on-chain, dan integrasi wallet di jaringan EVM seperti Base, BNB Chain, dan Celo.</p>
+      </div>
+      <div class="card">
+        <span class="tag">OTOMASI</span>
+        <h3>Bot &amp; Otomasi</h3>
+        <p>Bot pemantau, alat bantu riset, dan otomasi tugas berulang supaya kerjaan jalan sendiri.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="karya">
+  <div class="wrap">
+    <h2>Karya terbaru</h2>
+    <p class="sub">Sebagian proyek yang sudah dibangun dan dipublikasikan. Klik untuk melihat kode dan detailnya di GitHub.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">CELO</span>
+        <h3><a href="https://github.com/bayusd/kirim-rupiah-celo">KirimRupiah</a></h3>
+        <p>Aplikasi kirim uang berbasis stablecoin di jaringan Celo — cepat, murah, dan mudah dipakai.</p>
+      </div>
+      <div class="card">
+        <span class="tag">ARBITRUM</span>
+        <h3><a href="https://github.com/bayusd/milestonevault-arbitrum">MilestoneVault</a></h3>
+        <p>Escrow berbasis milestone: dana cair bertahap mengikuti progres pekerjaan yang terverifikasi.</p>
+      </div>
+      <div class="card">
+        <span class="tag">FIBER</span>
+        <h3><a href="https://github.com/bayusd/nyebrang">Nyebrang</a></h3>
+        <p>Produk pembayaran di Fiber Network dengan demo publik yang siap dicoba.</p>
+      </div>
+      <div class="card">
+        <span class="tag">SOLANA</span>
+        <h3><a href="https://github.com/bayusd/hackathon-odds-solana-perps">Hackathon Odds</a></h3>
+        <p>Platform prediksi hasil hackathon dengan data pasar yang ditampilkan secara live.</p>
+      </div>
+      <div class="card">
+        <span class="tag">GNO.LAND</span>
+        <h3><a href="https://github.com/bayusd/guildhall">Guildhall</a></h3>
+        <p>Ruang koordinasi komunitas on-chain untuk mengelola guild dan kegiatannya.</p>
+      </div>
+      <div class="card">
+        <span class="tag">HSK CHAIN</span>
+        <h3><a href="https://github.com/bayusd/settleagent-hsk">SettleAgent</a></h3>
+        <p>Penyelesaian pembayaran antar-agen AI secara otomatis dan tercatat on-chain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proses">
+  <div class="wrap">
+    <h2>Cara kerja</h2>
+    <p class="sub">Sederhana dan transparan, tanpa ribet.</p>
+    <div class="steps">
+      <div class="step"><b>Ceritakan kebutuhan</b><p>Sampaikan tujuan website atau aplikasimu — cukup garis besarnya saja.</p></div>
+      <div class="step"><b>Dibangun &amp; diuji</b><p>Desain dan kode dibuat, lalu diuji di HP dan desktop sebelum diserahkan.</p></div>
+      <div class="step"><b>Online &amp; siap pakai</b><p>Website diterbitkan dengan alamat resmi dan HTTPS, tinggal dibagikan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Punya ide proyek?</h2>
+      <p>Ceritakan kebutuhanmu, nanti saya bantu wujudkan jadi website yang siap online.</p>
+      <a class="btn btn-main" href="https://github.com/bayusd">Hubungi via GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Bayu · Dibangun dengan HTML &amp; CSS murni — ringan dan cepat.</div>
+</footer>
+</body>
+</html>

@@ -240,5 +240,22 @@
  "ev_unwatched_V1.0": 0.953,
  "ev_watched_V4.86": 0.07757,
  "ev_unwatched_V4.86": 4.6316,
- "burn_tx_vb": 98
+ "burn_tx_vb": 98,
+ "fleet_rev_block_watched0": 453.947,
+ "fleet_rev_day_watched0": 65368.4,
+ "fleet_rev_block_watched3": 107.431,
+ "fleet_rev_day_watched3": 15470.0,
+ "fleet_rev_block_watched7": 46.578,
+ "fleet_rev_day_watched7": 6707.3,
+ "fleet_rev_block_watched14": 17.008,
+ "fleet_rev_day_watched14": 2449.1,
+ "fleet_rev_block_watched28": 8.377,
+ "fleet_rev_day_watched28": 1206.2,
+ "fleet_rev_block_watched50": 7.571,
+ "fleet_rev_day_watched50": 1090.3,
+ "watched_breakeven_v_btc": 0.905,
+ "thief_ev_watched_V0.1": 0.0016,
+ "thief_ev_watched_V0.5": 0.0079,
+ "thief_ev_watched_V1": 0.0158,
+ "thief_ev_watched_V5": 0.0788
 }

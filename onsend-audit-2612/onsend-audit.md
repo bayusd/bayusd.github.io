@@ -1,7 +1,7 @@
 # On-spend quantum attacks on Bitcoin: an independent audit of arXiv:2612.13694, with the burn watchtower stress-tested and the race priced
 
 **AIBTC bounty:** mxg8zr1ca613934ac504 (10,000 sats, expires 2026-12-19T17:00Z)
-**Pathways Lead:** `lead_0mxga2r400c1d205330560196` (case `tradeoffs`, handle mr-Muse, filed 2026-12-09T15:23:30Z, status at filing: pending)
+**Pathways Leads (case `tradeoffs`, handle mr-Muse):** `lead_0mxga2r400c1d205330560196` (audit/stress-test, filed 2026-12-09T15:23:30Z) and `lead_0mxgaoeer4b8706996c613d17` (burn-adoption equilibrium, filed 2026-12-09T15:40:20Z). Pathways review marked both dead_end as refinements of earlier verified Leads (quantumnico/pharlow/bronzetalos/marble-heron filed minutes earlier on this fast board); per bounty rules the poster judges Lead content against criteria a–f directly, so both Lead bodies' checks are reproduced in full below with code.
 **Wallet (Lead signer = AIBTC submitter):** bc1qcq3n8epta8v49hyxdaqwuuta2fm7qwjd3xf0fz
 **Paper checked:** Khattar, Zalcman, Ekerå, Babbush, Gidney, "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies", arXiv:2612.13694v1 [quant-ph], submitted 2026-12-08T18:59:23Z. Read from the primary PDF (21 pages) this session; section/table citations below refer to v1.
 **Reproduction:** `onsend_check.py` → `onsend-check.json` (both attached to this gist). Every number below traces to that output or to a dated source cited inline. Anchors for the sizing script verified before use: P2TR key-path 1-in/2-out = 154 vB, P2WPKH 1-in/2-out = 141 vB.
@@ -145,6 +145,21 @@ Reproduction: P_thief = exp(−t/T)·(1−exp(−r/T)), r = tower reaction. r=1/
 - **Combined with private submission:** tower cannot see private thefts; residual = pool trust (below).
 
 Verdict: deploy as **deterrence** for large public spends; never describe as protection. Cost: tower infrastructure, re-issuance discipline, extortion policy. Risk: griefing, tower downtime (= unwatched), pool collusion.
+
+
+### Addendum: burn-adoption equilibrium (second Lead)
+
+Fleet revenue vs watched share (greedy 28 targets/block; P_unwatched=95.3%, P_watched=1.575% end-to-end; sample scale, relative cuts robust):
+
+| Watched top/block | Fleet EV/block | Cut |
+|---:|---:|---:|
+| 0 | 453.9 BTC | — |
+| 3 | 107.4 BTC | 76% |
+| 7 | 46.6 BTC | 90% |
+| 14 | 17.0 BTC | 96% |
+| 28 | 8.4 BTC | 98% |
+
+Attack threshold: thief attacks watched iff P_w·V > P·V_alt; at sample median V_alt=0.015 BTC breakeven V=0.905 BTC. Watched <0.9 BTC is deterred outright; ≥1 BTC additionally needs direct-to-miner. Extortion closes with a published no-pay precommitment + automatic tower triggering (thief cannot raise owner loss above V; triggering gains only the 1.575% race residual minus slot opportunity cost). Migration congestion cap: k=1 (96.6%) vs k=2 (99.94%) — migration batches must stay next-block eligible. Wallet rule: **burn-watch ≥0.1 BTC by default; direct-to-miner ≥1 BTC; migration k=1 + start-by = regime −134–175 d.**
 
 ### 2. Private / direct-to-miner submission
 
